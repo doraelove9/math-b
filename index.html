@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>math-b.js — Extended Math Library</title>
+  <title>math-b — Extended Math Library</title>
   <script src="./math-b.js"></script>
   <style>
     :root {
@@ -188,13 +188,13 @@
   <div class="container">
     <header>
       <span class="badge">Zero-Dependency JS Library</span>
-      <h1>math-b.js</h1>
+      <h1>math-b</h1>
       <p class="lead">
         標準の <code>Math</code> オブジェクトを拡張し、BigInt による任意桁の円周率計算・統計・整数論・角度変換を提供する軽量ライブラリ。
       </p>
       <div class="install-box">
-        <code id="cdn-code">&lt;script src="./math-b.js"&gt;&lt;/script&gt;</code>
-        <button class="btn" onclick="copyInstall()">Copy</button>
+        <code id="cdn-code">&lt;script src="https://doraelove9.github.io/math-b/math-b.js"&gt;&lt;/script&gt;</code>
+        <button class="btn" id="copy-btn" onclick="copyInstall()">Copy</button>
       </div>
     </header>
 
@@ -285,7 +285,9 @@
     </main>
 
     <footer>
-      Created by <a href="https://github.com/doraelove9" target="_blank" rel="noopener noreferrer">@doraelove9</a>
+      <a href="https://github.com/doraelove9/math-b" target="_blank" rel="noopener noreferrer">doraelove9/math-b</a>
+      &middot; Created by
+      <a href="https://github.com/doraelove9" target="_blank" rel="noopener noreferrer">@doraelove9</a>
     </footer>
   </div>
 
@@ -299,7 +301,11 @@
 
     function copyInstall() {
       const text = document.getElementById('cdn-code').textContent;
-      navigator.clipboard?.writeText(text);
+      navigator.clipboard?.writeText(text).then(() => {
+        const btn = document.getElementById('copy-btn');
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = 'Copy'; }, 1500);
+      });
     }
 
     function runPi() {

@@ -1,6 +1,9 @@
-# math-b.js
+# math-b
 
 JavaScript の標準 `Math` オブジェクトを拡張する、軽量・依存ゼロの数学ユーティリティライブラリです。BigInt を用いた任意桁の円周率計算、統計、整数論（素数・素因数分解・GCD/LCM）、角度変換を手軽に利用できます。
+
+- **Demo & Playground**: https://doraelove9.github.io/math-b/
+- **Repository**: https://github.com/doraelove9/math-b
 
 ## 導入方法
 
@@ -9,7 +12,7 @@ JavaScript の標準 `Math` オブジェクトを拡張する、軽量・依存�
 HTML に `math-b.js` を読み込むだけで、グローバルの `Math` オブジェクトに各メソッドが追加されます。
 
 ```html
-<script src="https://doraelove9.github.io/<repo-name>/math-b.js"></script>
+<script src="https://doraelove9.github.io/math-b/math-b.js"></script>
 ```
 
 またはローカル配置の場合：
